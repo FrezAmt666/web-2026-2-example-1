@@ -1,0 +1,239 @@
+/* Login Page */
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+}
+
+.login-card {
+  background-color: #ffffff;
+  border: 2px solid #000000;
+  padding: 1.5rem 1.75rem;
+  min-width: 300px;
+}
+
+.login-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.login-label {
+  font-size: 0.95rem;
+}
+
+.login-input {
+  flex: 1;
+  padding: 0.25rem 0.4rem;
+  border: 1px solid #666666;
+  font-size: 0.95rem;
+}
+
+.login-error {
+  margin: 0 0 0.75rem 0;
+  color: #b91c1c;
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+.login-actions {
+  display: flex;
+  justify-content: center;
+}
+
+.login-btn {
+  padding: 0.35rem 1.1rem;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+/* Game Page */
+.game-page {
+  min-height: 100vh;
+  padding: 1.25rem 2rem;
+}
+
+.game-wrapper {
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+.top-section {
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+  flex-wrap: wrap;
+}
+
+.canvas-box {
+  flex-shrink: 0;
+}
+
+.hangman-canvas {
+  display: block;
+}
+
+.hint-box {
+  flex: 1;
+  min-width: 240px;
+}
+
+.hint-text {
+  margin: 0 0 0.5rem 0;
+  font-size: 0.95rem;
+  color: #111827;
+}
+
+.hint-error-box {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+
+.section-line {
+  border: none;
+  border-top: 1px solid #999999;
+  margin: 1rem 0;
+}
+
+.controls-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.control-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.control-label {
+  width: 135px;
+  font-size: 0.95rem;
+  flex-shrink: 0;
+}
+
+.word-boxes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+.letter-box {
+  width: 34px;
+  height: 34px;
+  border: 2px solid #000000;
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.input-with-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.char-input {
+  width: 34px;
+  height: 34px;
+  border: 2px solid #000000;
+  background-color: #ffffff;
+  text-align: center;
+  font-size: 1rem;
+}
+
+.word-input {
+  width: 260px;
+  height: 34px;
+  border: 2px solid #000000;
+  background-color: #ffffff;
+  padding: 0 0.5rem;
+  font-size: 1rem;
+}
+
+.btn-control {
+  padding: 0.25rem 0.7rem;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.used-letters {
+  font-size: 0.95rem;
+}
+
+.logout-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 0.25rem;
+}
+
+.player-tag {
+  font-size: 0.85rem;
+  color: #334155;
+}
+
+/* Result & Play Again */
+.result-section {
+  text-align: center;
+  margin: 1rem 0 1.5rem 0;
+}
+
+.result-win {
+  color: #008000;
+  font-size: 2rem;
+  margin: 0 0 0.75rem 0;
+}
+
+.result-lose-wrap {
+  margin-bottom: 0.75rem;
+}
+
+.result-lose {
+  color: #b91c1c;
+  font-size: 2rem;
+  margin: 0 0 0.25rem 0;
+}
+
+.reveal-word {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.play-again-btn {
+  padding: 0.45rem 1.25rem;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+/* Score History Table */
+.score-section {
+  margin-top: 1.25rem;
+}
+
+.score-title {
+  margin: 0 0 0.75rem 0;
+  font-size: 0.95rem;
+}
+
+.score-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.95rem;
+}
+
+.score-table th,
+.score-table td {
+  padding: 0.2rem 0.75rem 0.2rem 0;
+}
